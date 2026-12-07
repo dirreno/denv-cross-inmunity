@@ -33,10 +33,12 @@ set_color pale1, [0.937, 0.812, 0.800]
 set_color pale2, [0.976, 0.941, 0.804]
 set_color pale3, [0.816, 0.871, 0.929]
 
-# ---- Dominios (CATH sobre 1OAN cadena A, aplicados a las dos cadenas)
-select dominioI,   E and resi 1-51+133-189+268-294
-select dominioII,  E and resi 52-132+190-267
-select dominioIII, E and resi 295-394
+# ---- Dominios (Modis et al. 2004, Nature 427:313, fig. 1a, aplicados a las
+# dos cadenas). No se usa la particion de CATH, que asigna la horquilla kl
+# (270-279) al dominio I en vez de al II.
+select dominioI,   E and resi 1-51+132-192+280-295
+select dominioII,  E and resi 52-131+193-279
+select dominioIII, E and resi 296-394
 
 # ---- Sitios epitopicos de DistancesCalculation.ipynb
 select epi_DI,   E and resi 47+123-126+148-165+167+170-177+180+279+293
@@ -88,12 +90,16 @@ hide everything
 show surface, E
 set transparency, 0.0
 set surface_quality, 1
+# El tono sale SIEMPRE del dominio estructural, tanto en el palido como en el
+# pleno. No se usa epi_DI/epi_DII/epi_DIII para colorear: esos son el grupo que
+# les da DistancesCalculation.ipynb, que discrepa del dominio estructural en 6
+# posiciones (123-126, 279, 282) y dejaba parches del color de otro dominio.
 color pale1, dominioI
 color pale2, dominioII
 color pale3, dominioIII
-color dom1, epi_DI
-color dom2, epi_DII
-color dom3, epi_DIII
+color dom1, epitopos and dominioI
+color dom2, epitopos and dominioII
+color dom3, epitopos and dominioIII
 zoom E, buffer=2, complete=1
 ray 2400, 2400
 png figures/pymol_E_dimero_superficie.png, dpi=300
