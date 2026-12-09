@@ -1,0 +1,58 @@
+figura	trimestre_ini	linaje	secuencias	n_trimestre
+DENV2_skyline	2021.25	2III_D.2	3	3
+DENV2_skyline	2021.25	2II_F.1.1.2	0	3
+DENV2_skyline	2021.25	otros linajes	0	3
+DENV2_skyline	2021.5	2III_D.2	2	2
+DENV2_skyline	2021.5	2II_F.1.1.2	0	2
+DENV2_skyline	2021.5	otros linajes	0	2
+DENV2_skyline	2021.75	2III_D.2	17	17
+DENV2_skyline	2021.75	2II_F.1.1.2	0	17
+DENV2_skyline	2021.75	otros linajes	0	17
+DENV2_skyline	2022.0	2III_D.2	3	3
+DENV2_skyline	2022.0	2II_F.1.1.2	0	3
+DENV2_skyline	2022.0	otros linajes	0	3
+DENV2_skyline	2022.25	2III_D.2	0	1
+DENV2_skyline	2022.25	2II_F.1.1.2	1	1
+DENV2_skyline	2022.25	otros linajes	0	1
+DENV2_skyline	2022.75	2III_D.2	0	29
+DENV2_skyline	2022.75	2II_F.1.1.2	29	29
+DENV2_skyline	2022.75	otros linajes	0	29
+DENV2_skyline	2023.0	2III_D.2	1	13
+DENV2_skyline	2023.0	2II_F.1.1.2	12	13
+DENV2_skyline	2023.0	otros linajes	0	13
+DENV2_skyline	2023.25	2III_D.2	4	8
+DENV2_skyline	2023.25	2II_F.1.1.2	4	8
+DENV2_skyline	2023.25	otros linajes	0	8
+DENV2_skyline	2023.5	2III_D.2	8	15
+DENV2_skyline	2023.5	2II_F.1.1.2	7	15
+DENV2_skyline	2023.5	otros linajes	0	15
+DENV2_skyline	2023.75	2III_D.2	9	13
+DENV2_skyline	2023.75	2II_F.1.1.2	4	13
+DENV2_skyline	2023.75	otros linajes	0	13
+DENV2_skyline	2024.0	2III_D.2	29	61
+DENV2_skyline	2024.0	2II_F.1.1.2	32	61
+DENV2_skyline	2024.0	otros linajes	0	61
+DENV2_skyline	2024.25	2III_D.2	16	50
+DENV2_skyline	2024.25	2II_F.1.1.2	32	50
+DENV2_skyline	2024.25	otros linajes	2	50
+DENV2_skyline	2024.5	2III_D.2	4	64
+DENV2_skyline	2024.5	2II_F.1.1.2	58	64
+DENV2_skyline	2024.5	otros linajes	2	64
+DENV3_reemergencia	2023.25	3III_C.1	1	1
+DENV3_reemergencia	2023.25	3III_C.2	0	1
+DENV3_reemergencia	2023.25	otros linajes	0	1
+DENV3_reemergencia	2023.5	3III_C.1	18	18
+DENV3_reemergencia	2023.5	3III_C.2	0	18
+DENV3_reemergencia	2023.5	otros linajes	0	18
+DENV3_reemergencia	2023.75	3III_C.1	13	13
+DENV3_reemergencia	2023.75	3III_C.2	0	13
+DENV3_reemergencia	2023.75	otros linajes	0	13
+DENV3_reemergencia	2024.0	3III_C.1	21	21
+DENV3_reemergencia	2024.0	3III_C.2	0	21
+DENV3_reemergencia	2024.0	otros linajes	0	21
+DENV3_reemergencia	2024.25	3III_C.1	20	20
+DENV3_reemergencia	2024.25	3III_C.2	0	20
+DENV3_reemergencia	2024.25	otros linajes	0	20
+DENV3_reemergencia	2024.5	3III_C.1	4	4
+DENV3_reemergencia	2024.5	3III_C.2	0	4
+DENV3_reemergencia	2024.5	otros linajes	0	4

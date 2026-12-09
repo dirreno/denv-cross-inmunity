@@ -1,0 +1,26 @@
+anio	casos	unidad_fuente	estado	nota
+2000	22782	agregada	ok	
+2001	55360	agregada	ok	
+2002	77127	agregada	ok	
+2003		agregada	mal_etiquetado	el archivo contiene datos de 2002, no de 2003
+2004	22199	agregada	ok	
+2005	22361	agregada	parcial	solo semanas 26-52 (27 de ~52)
+2006	22088	agregada	parcial	solo semanas 1-35 (35 de ~52)
+2007	35074	individual	ok	
+2008	32793	individual	ok	
+2009	45345	individual	ok	
+2010	147224	individual	ok	
+2011	29386	individual	ok	
+2012	52467	individual	ok	
+2013	122441	individual	ok	
+2014	105356	individual	ok	
+2015	95023	individual	ok	
+2016	100117	individual	ok	
+2017	25048	individual	ok	
+2018	43652	individual	ok	
+2019	123641	individual	ok	
+2020	76419	individual	ok	
+2021	49325	individual	ok	
+2022	65691	individual	ok	
+2023	126411	individual	ok	
+2024	309627	individual	ok	
